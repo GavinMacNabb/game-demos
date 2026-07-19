@@ -21,606 +21,6 @@ Some catalog entries are inspired by classic custom maps, party games, and PvP
 modes. Entries use original project-safe names and focus on the underlying
 mechanics, Godot learning value, UI flows, and prototype scope.
 
-## Advanced Online And Persistent Concepts
-
-These ideas are larger than the normal one-to-three-day demo target. Keep them
-separate from the main catalog until the project has stronger Godot conventions,
-save/load patterns, and networking experiments.
-
-### Sector Raiders
-
-- Number: 001
-- ID: game-sector-raiders
-- Category: persistent space action RPG.
-- Core loop: travel between sectors, fight enemies or players, gather cargo, and
-  upgrade a ship over repeated sessions.
-- Godot concepts: top-down ship movement, projectile combat, sector portals,
-  equipment resources, save data, faction zones.
-- Menu/UI focus: ship fitting, minimap, cargo inventory, faction status, mission
-  tracker, station services.
-- V1 features: three sectors, one station, two enemy types, cargo pickups, one
-  upgrade path.
-- Stretch features: PvP zones, bosses, clans, territory control, persistent
-  economy.
-- Expansion hooks: AI wingmen; local arena mode; hosted persistent sector
-  server.
-- Effort: 4-6 weeks. Scores: Learning 5, UI 5, Complexity 5, Reuse 5.
-
-### Scrap Galaxy
-
-- Number: 002
-- ID: game-scrap-galaxy
-- Category: cooperative space action RPG.
-- Core loop: explore planets, fight strange enemies, collect scrap, experiment
-  with weapons, and improve a ship.
-- Godot concepts: physics movement, procedural loot, weapon modifiers, enemy
-  states, boss behaviours, co-op authority boundaries.
-- Menu/UI focus: inventory grid, weapon comparison, ship stats, galaxy map,
-  co-op ready state.
-- V1 features: two planets, four weapons, equipment upgrades, one cooperative
-  boss slice.
-- Stretch features: procedural weapons, crafting, exotic planets, trading,
-  hosted co-op galaxy.
-- Expansion hooks: AI companion ships; local split-screen combat; hosted co-op
-  galaxy.
-- Effort: 4-6 weeks. Scores: Learning 5, UI 4, Complexity 5, Reuse 5.
-
-### Fleet Captain
-
-- Number: 003
-- ID: game-fleet-captain
-- Category: fleet-management action RPG.
-- Core loop: pilot one ship, command support vessels, complete missions, and
-  improve the fleet roster.
-- Godot concepts: steering behaviours, formations, command systems, equipment
-  loadouts, mission data, save data.
-- Menu/UI focus: fleet roster, tactical commands, ship fitting, mission log,
-  follower status.
-- V1 features: player ship, two AI followers, three missions, basic equipment
-  progression.
-- Stretch features: captured ships, specialist crew, fleet battles, station
-  ownership.
-- Expansion hooks: AI captain personalities; local fleet duels; hosted faction
-  warfare.
-- Effort: 3-5 weeks. Scores: Learning 5, UI 5, Complexity 5, Reuse 5.
-
-### Frontier Trader
-
-- Number: 004
-- ID: game-frontier-trader
-- Category: persistent trading and exploration.
-- Core loop: buy goods, travel between systems, react to prices, avoid pirates,
-  and grow a trading route.
-- Godot concepts: economic simulation, graph navigation, event systems,
-  save/load, data-driven markets, route planning.
-- Menu/UI focus: market screen, route planner, cargo hold, ship status, price
-  history.
-- V1 features: six systems, four commodities, dynamic prices, fuel costs, basic
-  piracy events.
-- Stretch features: manufacturing, player markets, corporations, political
-  borders.
-- Expansion hooks: AI traders; asynchronous local simulation; hosted shared
-  economy.
-- Effort: 2-4 weeks. Scores: Learning 5, UI 5, Complexity 4, Reuse 5.
-
-### Sector Arena
-
-- Number: 005
-- ID: game-sector-arena
-- Category: online arcade space combat.
-- Core loop: enter an arena, change ship classes, capture objectives, and
-  destroy opponents in short team matches.
-- Godot concepts: projectiles, team logic, respawning, arena boundaries,
-  objective ownership, multiplayer prediction.
-- Menu/UI focus: scoreboard, class selector, radar, objective indicators, match
-  results.
-- V1 features: one arena, three ship classes, bot team deathmatch, one capture
-  point mode.
-- Stretch features: persistent rankings, large maps, custom servers, community
-  arenas.
-- Expansion hooks: bot opponents; local LAN matches; hosted dedicated servers.
-- Effort: 3-5 weeks. Scores: Learning 5, UI 3, Complexity 5, Reuse 5.
-
-### Fleet Clockwork
-
-- Number: 006
-- ID: game-fleet-clockwork
-- Category: asynchronous empire strategy.
-- Core loop: construct buildings, research technology, dispatch fleets, and
-  expand to new planets through timed actions.
-- Godot concepts: timed jobs, offline progression, resource simulation,
-  database-friendly persistence, reports.
-- Menu/UI focus: build queues, research tree, fleet planner, reports inbox,
-  planet overview.
-- V1 features: one planet, six buildings, three ships, timed expeditions,
-  accelerated local clock.
-- Stretch features: alliances, espionage, seasonal galaxies, fleet interception.
-- Expansion hooks: AI rival empires; local accelerated mode; hosted persistent
-  universe.
-- Effort: 2-4 weeks. Scores: Learning 5, UI 5, Complexity 4, Reuse 4.
-
-### Crewship
-
-- Number: 007
-- ID: game-crewship
-- Category: cooperative spaceship management.
-- Core loop: players operate ship stations, travel, fight, route power, and
-  repair damage under pressure.
-- Godot concepts: shared ship state, interaction stations, subsystem health,
-  minigames, role-specific controls, multiplayer authority.
-- Menu/UI focus: cockpit stations, power routing, damage report, navigation map,
-  role prompts.
-- V1 features: pilot, gunner, and engineer stations; one ship; three short
-  missions.
-- Stretch features: boarding, trading, crew progression, larger ships.
-- Expansion hooks: AI crew members; strong local co-op; hosted four-player
-  missions.
-- Effort: 3-5 weeks. Scores: Learning 5, UI 5, Complexity 5, Reuse 5.
-
-### Shared Platform World
-
-- Number: 008
-- ID: game-shared-platform-world
-- Category: collaborative building platformer.
-- Core loop: build a level while other players explore, solve, and modify it in
-  real time.
-- Godot concepts: multiplayer editing, tile synchronization, permissions,
-  persistent rooms, platform controller reuse.
-- Menu/UI focus: building palette, player list, permissions, world browser,
-  save/publish flow.
-- V1 features: shared tile placement, platforming, saved rooms, four-player
-  local or LAN-style session.
-- Stretch features: logic blocks, ownership, public worlds, moderation tools.
-- Expansion hooks: AI building assistant; local collaborative mode; hosted
-  persistent worlds.
-- Effort: 3-5 weeks. Scores: Learning 5, UI 5, Complexity 5, Reuse 5.
-
-### Slow Galactic Diplomacy
-
-- Number: 009
-- ID: game-slow-galactic-diplomacy
-- Category: asynchronous multiplayer strategy.
-- Core loop: expand across stars, negotiate alliances, issue orders, and watch
-  them resolve over long turns.
-- Godot concepts: persistent state, scheduled actions, messaging, fog of war,
-  map graph data.
-- Menu/UI focus: galaxy map, diplomacy inbox, order planner, event timeline,
-  alliance status.
-- V1 features: four-player local accelerated galaxy, fleet movement, economy,
-  private messages.
-- Stretch features: espionage, treaties, custom victory conditions, observers.
-- Expansion hooks: AI empires; local accelerated campaigns; hosted week-long
-  matches.
-- Effort: 3-5 weeks. Scores: Learning 5, UI 5, Complexity 5, Reuse 4.
-
-### Social Dungeon Hub
-
-- Number: 010
-- ID: game-social-dungeon-hub
-- Category: lightweight social action RPG.
-- Core loop: meet players in a shared town, form groups, enter short dungeons,
-  collect loot, and return to upgrade.
-- Godot concepts: multiplayer lobbies, instancing, inventory, dialogue, combat
-  states, party formation.
-- Menu/UI focus: chat, party panel, equipment, quest board, dungeon browser,
-  loot results.
-- V1 features: one town, one dungeon, three classes, basic loot, AI party fill.
-- Stretch features: guild halls, trading, rotating events, player housing.
-- Expansion hooks: AI party members; local dungeon mode; hosted shared town.
-- Effort: 5-8 weeks. Scores: Learning 5, UI 5, Complexity 5, Reuse 5.
-
-### Arcade Club World
-
-- Number: 011
-- ID: game-arcade-club-world
-- Category: social world and minigame hub.
-- Core loop: explore a shared plaza, customize a character, enter minigames, and
-  accumulate social progression.
-- Godot concepts: avatar customization, scene portals, minigame framework,
-  persistent profiles, activity routing.
-- Menu/UI focus: wardrobe, friends list, town map, activity browser, tournament
-  panel.
-- V1 features: shared plaza slice, avatar customization, three local minigames,
-  profile save data.
-- Stretch features: housing, trading, seasonal events, player-hosted
-  tournaments.
-- Expansion hooks: AI town characters; strong local minigames; hosted social
-  hub.
-- Effort: 4-6 weeks. Scores: Learning 5, UI 5, Complexity 5, Reuse 5.
-
-## Advanced 3D And N64-Inspired Concepts
-
-These ideas are larger 3D, XR, or local multiplayer concepts built around one
-memorable interaction: climbing, driving, photographing, grappling, piloting,
-destroying, or exploring compact worlds.
-
-### Jungle Clamber VR
-
-- Number: 012
-- ID: game-jungle-clamber-vr
-- Category: VR movement collectathon.
-- Core loop: climb, swing, launch, grab, throw, and break objects through compact
-  jungle playgrounds while unlocking movement forms and meaningful shortcuts.
-- Godot concepts: OpenXR, hand locomotion, climbing surfaces, grab interactions,
-  comfort options, collectible tracking, checkpointing.
-- Menu/UI focus: wrist-mounted map, ability bracelets, collectible journal,
-  comfort settings, movement gain options.
-- V1 features: one jungle hub, three movement styles, 30 meaningful
-  collectibles, one boss chase, seated or stick-locomotion fallback.
-- Stretch features: four-player co-op, character archetypes, mine-cart sections,
-  underwater areas, time trials.
-- Expansion hooks: AI animal companions; local non-XR play is limited; hosted
-  co-op expeditions and races are a long-term fit.
-- Effort: 6-10 weeks. Scores: Learning 5, UI 4, Complexity 5, Reuse 5.
-
-### Pocket Collectathon
-
-- Number: 013
-- ID: game-pocket-collectathon
-- Category: compact 3D platform adventure.
-- Core loop: enter small themed worlds, learn movement combinations, defeat
-  bosses, and collect keys that transform the hub.
-- Godot concepts: third-person controller, spring-arm camera, moving platforms,
-  abilities, collectibles, world-state saving.
-- Menu/UI focus: world map, move list, collection journal, accessibility
-  controls, hub progress.
-- V1 features: one hub, three levels, five movement abilities, three bosses.
-- Stretch features: character transformations, co-op, challenge variants,
-  secret endings.
-- Expansion hooks: AI companion hints; local split-screen; hosted speedrun
-  ghosts.
-- Effort: 4-7 weeks. Scores: Learning 5, UI 3, Complexity 4, Reuse 5.
-
-### Creature Crew
-
-- Number: 014
-- ID: game-creature-crew
-- Category: creature-possession puzzle platformer.
-- Core loop: take control of different robotic animals and use their unique
-  bodies to solve environmental puzzles.
-- Godot concepts: character possession, shared input interfaces, creature
-  abilities, physics interactions, state persistence, puzzle gates.
-- Menu/UI focus: creature scanner, ability display, area objectives, collection
-  catalogue.
-- V1 features: six creatures, one open facility, ten puzzles, one escape
-  sequence.
-- Stretch features: creature combinations, stealth areas, multiplayer possession
-  races.
-- Expansion hooks: AI-controlled abandoned creatures; local co-op; hosted puzzle
-  challenges.
-- Effort: 3-5 weeks. Scores: Learning 5, UI 3, Complexity 4, Reuse 5.
-
-### Demolition Convoy
-
-- Number: 015
-- ID: game-demolition-convoy
-- Category: vehicle destruction puzzle.
-- Core loop: clear a route for an unstoppable convoy by destroying buildings
-  with specialized vehicles before time runs out.
-- Godot concepts: vehicle controllers, destructible structures, chained physics
-  events, route timers, mission scoring.
-- Menu/UI focus: convoy map, destruction percentage, vehicle selector, route
-  warnings, medal times.
-- V1 features: one vehicle, one destructible neighbourhood, one moving convoy,
-  modular buildings, medal times.
-- Stretch features: four vehicles, collapsing bridges, cooperative crews, city
-  editor, dynamic disasters.
-- Expansion hooks: AI convoy driver; strong local score competition; hosted
-  daily demolition maps.
-- Effort: 3-5 weeks. Scores: Learning 5, UI 3, Complexity 4, Reuse 5.
-
-### Temporal Outbreak
-
-- Number: 016
-- ID: game-temporal-outbreak
-- Category: open-zone alien survival.
-- Core loop: travel through a threatened region, commandeer vehicles, rescue
-  civilians, and stop timed alien harvest events.
-- Godot concepts: open-zone streaming, vehicle entry, event scheduling, civilian
-  AI, enemy spawning, regional state.
-- Menu/UI focus: regional map, outbreak meter, vehicle status, rescue tracker,
-  event alerts.
-- V1 features: one rural region, four vehicles, three alien types, five timed
-  events.
-- Stretch features: different historical eras, large alien bosses, cooperative
-  patrols.
-- Expansion hooks: AI rescue squads; limited local play; hosted cooperative
-  regions.
-- Effort: 5-8 weeks. Scores: Learning 5, UI 4, Complexity 5, Reuse 5.
-
-### Jetpack Rangers
-
-- Number: 017
-- ID: game-jetpack-rangers
-- Category: third-person cooperative shooter.
-- Core loop: clear alien-infested areas, rescue captives, use jetpacks to reach
-  hidden routes, and defeat bosses.
-- Godot concepts: third-person aiming, lock-on targeting, enemy navigation,
-  jetpack physics, cooperative revival, rescue objectives.
-- Menu/UI focus: weapon wheel, rescue tracker, mission map, character loadout,
-  revive prompts.
-- V1 features: three characters, four weapons, one planet, one boss, rescue
-  objectives.
-- Stretch features: local co-op, companion creatures, branching planets, vehicle
-  sections.
-- Expansion hooks: AI squadmates; local split-screen; hosted three-player
-  campaigns.
-- Effort: 4-7 weeks. Scores: Learning 5, UI 3, Complexity 5, Reuse 5.
-
-### Toybox Stunt Park
-
-- Number: 018
-- ID: game-toybox-stunt-park
-- Category: physics platform sandbox.
-- Core loop: manipulate objects, operate strange vehicles, and complete
-  stunt-based puzzles in a compact amusement park.
-- Godot concepts: rigid-body interaction, ropes, pulleys, vehicles, physical
-  switches, reusable puzzle components.
-- Menu/UI focus: stunt checklist, vehicle selector, collectible inventions,
-  reset controls.
-- V1 features: one amusement park, three vehicles, fifteen physics challenges.
-- Stretch features: level editor, cooperative puzzles, destructible attractions.
-- Expansion hooks: AI challenge designer; local shared-screen play; hosted
-  player-built parks.
-- Effort: 3-5 weeks. Scores: Learning 5, UI 3, Complexity 5, Reuse 5.
-
-### Wildlife Lens
-
-- Number: 019
-- ID: game-wildlife-lens
-- Category: photography exploration.
-- Core loop: travel through habitats, observe creature behaviour, and photograph
-  rare interactions for research requests.
-- Godot concepts: spline movement, creature schedules, scoring regions, camera
-  capture, behavioural state machines.
-- Menu/UI focus: camera HUD, photo album, research requests, species catalogue,
-  route select.
-- V1 features: one route, twelve creatures, photo scoring, repeatable day and
-  night variants.
-- Stretch features: free-roaming expeditions, bait tools, environmental changes,
-  shared galleries.
-- Expansion hooks: AI-generated research assignments; local photo comparison;
-  hosted weekly photography contests.
-- Effort: 2-4 weeks. Scores: Learning 5, UI 5, Complexity 3, Reuse 4.
-
-### Expedition Kart World
-
-- Number: 020
-- ID: game-expedition-kart-world
-- Category: adventure racing.
-- Core loop: explore a hub, discover races, defeat track champions, and unlock
-  new vehicles.
-- Godot concepts: kart physics, hovercraft and aircraft controllers, checkpoint
-  systems, hub progression, boss races.
-- Menu/UI focus: vehicle selection, world map, trophy cabinet, time-trial
-  ghosts.
-- V1 features: one hub, six tracks, kart and hovercraft, one boss race.
-- Stretch features: planes, cooperative adventure, track editor, vehicle
-  upgrades.
-- Expansion hooks: racing bots; excellent local multiplayer; hosted time trials.
-- Effort: 4-7 weeks. Scores: Learning 5, UI 4, Complexity 5, Reuse 5.
-
-### Backroad Battle Racing
-
-- Number: 021
-- ID: game-backroad-battle-racing
-- Category: exploration-focused arcade racing.
-- Core loop: race through long environmental courses while finding shortcuts,
-  secrets, and alternate routes.
-- Godot concepts: arcade vehicle physics, branching checkpoints, environmental
-  destruction, opponent AI, route discovery.
-- Menu/UI focus: course map, shortcut discoveries, vehicle garage, event
-  selection.
-- V1 features: three long tracks, four cars, shortcuts, local split-screen.
-- Stretch features: weather, chase events, stunt collectibles, track variations.
-- Expansion hooks: AI racers; excellent local multiplayer; hosted ghost
-  competitions.
-- Effort: 3-5 weeks. Scores: Learning 5, UI 3, Complexity 4, Reuse 5.
-
-### Mountain Mischief
-
-- Number: 022
-- ID: game-mountain-mischief
-- Category: party snowboarding.
-- Core loop: race down mountains, perform tricks, and interfere with opponents
-  using items and environmental abilities.
-- Godot concepts: slope physics, trick detection, race checkpoints, item
-  systems, terrain generation.
-- Menu/UI focus: trick meter, race position, equipment shop, mountain map.
-- V1 features: three courses, four riders, tricks, six items.
-- Stretch features: mountain hub, avalanche events, board customization, course
-  editor.
-- Expansion hooks: racing bots; excellent local multiplayer; hosted seasonal
-  tournaments.
-- Effort: 3-5 weeks. Scores: Learning 5, UI 3, Complexity 4, Reuse 5.
-
-### Island Wake
-
-- Number: 023
-- ID: game-island-wake
-- Category: water racing and stunt game.
-- Core loop: race personal watercraft through changing waves while balancing
-  speed, turning, and stability.
-- Godot concepts: buoyancy approximations, procedural waves, vehicle handling,
-  weather states, course gates.
-- Menu/UI focus: course radar, lap information, balance indicator, weather
-  forecast.
-- V1 features: two watercraft, three courses, dynamic waves, time trials.
-- Stretch features: storm races, rescue events, open-water exploration, local
-  multiplayer.
-- Expansion hooks: AI racers; local split-screen; hosted weekly conditions.
-- Effort: 3-5 weeks. Scores: Learning 5, UI 2, Complexity 5, Reuse 4.
-
-### Rescue Wings
-
-- Number: 024
-- ID: game-rescue-wings
-- Category: relaxed aviation challenge.
-- Core loop: complete precision flying, landing, rescue, and photography
-  challenges using unusual aircraft.
-- Godot concepts: simplified flight physics, rings and checkpoints, scoring
-  zones, wind simulation, replay cameras.
-- Menu/UI focus: instruments, mission briefing, medal scores, replay camera.
-- V1 features: hang glider, gyrocopter, jetpack, six missions.
-- Stretch features: island free flight, emergencies, cooperative rescue
-  missions.
-- Expansion hooks: AI instructors; pass-and-play scores; hosted flight
-  challenges.
-- Effort: 2-4 weeks. Scores: Learning 5, UI 3, Complexity 4, Reuse 4.
-
-### Branching Star Squadron
-
-- Number: 025
-- ID: game-branching-star-squadron
-- Category: arcade rail shooter.
-- Core loop: fly short missions, rescue allies, lock onto targets, and discover
-  alternate routes through performance objectives.
-- Godot concepts: spline movement, lock-on weapons, scripted encounters,
-  branching campaign state, wingmate AI.
-- Menu/UI focus: targeting display, wingmate status, route map, mission score.
-- V1 features: four missions, two route branches, three weapons, one boss.
-- Stretch features: all-range combat, cooperative wingmates, procedural
-  challenge runs.
-- Expansion hooks: AI squad dialogue; local cooperative gunners; hosted score
-  attacks.
-- Effort: 3-5 weeks. Scores: Learning 5, UI 3, Complexity 4, Reuse 5.
-
-### Reactor League
-
-- Number: 026
-- ID: game-reactor-league
-- Category: extreme anti-gravity racing.
-- Core loop: maintain high speed, manage vehicle energy, boost strategically,
-  and eliminate rivals on hazardous tracks.
-- Godot concepts: spline-assisted vehicle physics, magnetic track adhesion,
-  boost energy, collision damage, large racing fields.
-- Menu/UI focus: energy bar, speedometer, rival tracker, machine tuning.
-- V1 features: six vehicles, four tracks, boost, collision damage.
-- Stretch features: track generator, elimination league, vehicle construction.
-- Expansion hooks: racing bots; local split-screen; hosted tournaments.
-- Effort: 4-6 weeks. Scores: Learning 5, UI 3, Complexity 5, Reuse 5.
-
-### Briefcase Protocol
-
-- Number: 027
-- ID: game-briefcase-protocol
-- Category: objective-based arena shooter.
-- Core loop: compete in compact maps using unusual objectives such as briefcase
-  capture, territory control, and elimination variants.
-- Godot concepts: first-person controller, hitscan weapons, inventory,
-  objective scripting, bot AI, multiplayer synchronization.
-- Menu/UI focus: weapon inventory, objective tracker, radar, match setup,
-  scoreboard.
-- V1 features: two maps, six weapons, briefcase capture, elimination and
-  territory modes.
-- Stretch features: gadgets, bots with personalities, destructible doors,
-  asymmetric missions.
-- Expansion hooks: strong AI bots; excellent local split-screen; hosted private
-  matches.
-- Effort: 4-7 weeks. Scores: Learning 5, UI 3, Complexity 5, Reuse 5.
-
-### Primal Expedition
-
-- Number: 028
-- ID: game-primal-expedition
-- Category: exploration shooter.
-- Core loop: navigate dense wilderness, hunt creatures, uncover ruins, and
-  assemble powerful weapons.
-- Godot concepts: first-person combat, creature AI, fog and visibility,
-  interconnected level design, weapon progression.
-- Menu/UI focus: weapon wheel, compass, ruin map, creature journal.
-- V1 features: one jungle region, five creatures, four weapons, one ruin.
-- Stretch features: climbing, survival systems, cooperative expeditions, giant
-  bosses.
-- Expansion hooks: AI tracker companion; local play is limited; hosted co-op
-  hunting.
-- Effort: 4-7 weeks. Scores: Learning 5, UI 3, Complexity 5, Reuse 5.
-
-### Bomb Fortress
-
-- Number: 029
-- ID: game-bomb-fortress
-- Category: 3D bomb puzzle arena.
-- Core loop: place bombs, chain explosions, throw opponents, and reshape arena
-  routes in short local matches.
-- Godot concepts: grid-aware explosions, bomb physics, destructible terrain,
-  local multiplayer, power-ups, match management.
-- Menu/UI focus: power-up display, round score, arena overview, modifier
-  selection.
-- V1 features: four-player local play, three arenas, throwable bombs,
-  destructible blocks.
-- Stretch features: adventure puzzles, remote bombs, moving arenas, online
-  matchmaking.
-- Expansion hooks: AI bombers; excellent local multiplayer; hosted party rooms.
-- Effort: 1-3 weeks. Scores: Learning 5, UI 3, Complexity 3, Reuse 5.
-
-### Pocket Party Stadium
-
-- Number: 030
-- ID: game-pocket-party-stadium
-- Category: local minigame collection.
-- Core loop: compete in rapid physical and timing-based challenges across a
-  tournament playlist.
-- Godot concepts: reusable round manager, scene switching, shared input
-  framework, scoring, minigame rules.
-- Menu/UI focus: player join screen, instructions, tournament board, results,
-  minigame voting.
-- V1 features: six minigames, four players, tournament playlist.
-- Stretch features: team games, modifiers, online rooms, community-created
-  games.
-- Expansion hooks: AI fill players; excellent local play; hosted party lobbies.
-- Effort: 2-4 weeks. Scores: Learning 5, UI 4, Complexity 4, Reuse 5.
-
-### Clockwork Village
-
-- Number: 031
-- ID: game-clockwork-village
-- Category: repeating-time adventure simulation.
-- Core loop: investigate a small village over a repeating cycle and alter
-  interconnected character schedules.
-- Godot concepts: scheduled NPC behaviour, persistent flags, dialogue graphs,
-  time simulation, save-state separation.
-- Menu/UI focus: timeline notebook, character relationships, quest clues, cycle
-  controls.
-- V1 features: one village, eight characters, one day cycle, three
-  interconnected mysteries.
-- Stretch features: alternate timelines, disguises, procedural incidents,
-  cooperative investigation.
-- Expansion hooks: AI-generated rumours as optional flavour; local play is
-  limited; hosted shared mystery seeds.
-- Effort: 4-7 weeks. Scores: Learning 5, UI 5, Complexity 5, Reuse 5.
-
-### Paperbound Quest
-
-- Number: 032
-- ID: game-paperbound-quest
-- Category: 2.5D comedic role-playing game.
-- Core loop: explore diorama environments, recruit companions, and use timed
-  inputs in turn-based battles.
-- Godot concepts: 2D characters in 3D spaces, dialogue systems, turn queues,
-  timed-action combat, companion abilities.
-- Menu/UI focus: party screen, badge loadout, dialogue boxes, battle commands.
-- V1 features: one town, one dungeon, two companions, six enemy types.
-- Stretch features: branching dialogue, cooking, badges, audience reactions.
-- Expansion hooks: AI battle hints; local second-player companion; hosted
-  challenge battles.
-- Effort: 4-7 weeks. Scores: Learning 5, UI 5, Complexity 4, Reuse 5.
-
-### Grapple Circuit
-
-- Number: 033
-- ID: game-grapple-circuit
-- Category: arcade wrestling sandbox.
-- Core loop: grapple, counter, use the environment, build momentum, and trigger
-  finishing moves.
-- Godot concepts: hierarchical combat states, contextual animations, stamina,
-  grappling sockets, local multiplayer.
-- Menu/UI focus: momentum meters, wrestler creator, move selection, match rules.
-- V1 features: four wrestlers, one ring, grapples, counters, pinning.
-- Stretch features: backstage arenas, character creator, tournaments, tag teams.
-- Expansion hooks: AI wrestlers; excellent local multiplayer; hosted leagues.
-- Effort: 4-7 weeks. Scores: Learning 5, UI 4, Complexity 5, Reuse 4.
-
 ## Recommended First Wave
 
 Start with arcade foundations because they build fast, expose core loops, and
@@ -638,7 +38,7 @@ create reusable UI patterns without heavy content production.
 
 ### Pong
 
-- Number: 034
+- Number: 001
 - ID: game-pong
 - Category: arcade sports.
 - Core loop: move paddles, deflect the ball, score when the opponent misses.
@@ -655,7 +55,7 @@ create reusable UI patterns without heavy content production.
 
 ### Breakout
 
-- Number: 035
+- Number: 002
 - ID: game-breakout
 - Category: arcade action.
 - Core loop: keep the ball alive, clear bricks, advance through layouts.
@@ -671,7 +71,7 @@ create reusable UI patterns without heavy content production.
 
 ### Snake
 
-- Number: 036
+- Number: 003
 - ID: game-snake
 - Category: grid arcade.
 - Core loop: steer a growing snake, eat food, avoid walls and yourself.
@@ -686,7 +86,7 @@ create reusable UI patterns without heavy content production.
 
 ### Asteroids
 
-- Number: 037
+- Number: 004
 - ID: game-asteroids
 - Category: arcade shooter.
 - Core loop: fly, shoot rocks, survive waves, manage momentum.
@@ -701,7 +101,7 @@ create reusable UI patterns without heavy content production.
 
 ### Space Invaders
 
-- Number: 038
+- Number: 005
 - ID: game-space-invaders
 - Category: fixed-screen shooter.
 - Core loop: move, shoot invaders, dodge fire, survive advancing waves.
@@ -716,7 +116,7 @@ create reusable UI patterns without heavy content production.
 
 ### Frogger
 
-- Number: 039
+- Number: 006
 - ID: game-frogger
 - Category: arcade traversal.
 - Core loop: cross hazard lanes, time movement, reach safe goals.
@@ -731,7 +131,7 @@ create reusable UI patterns without heavy content production.
 
 ### Bomberman-Like
 
-- Number: 040
+- Number: 007
 - ID: game-bomberman-like
 - Category: grid action.
 - Core loop: place bombs, destroy blocks, trap opponents, collect power-ups.
@@ -746,7 +146,7 @@ create reusable UI patterns without heavy content production.
 
 ### Ricochet Tank Maze
 
-- Number: 041
+- Number: 008
 - ID: game-ricochet-tank-maze
 - Category: local party combat.
 - Core loop: drive tanks through tight mazes, line up bouncing shots, and win
@@ -766,7 +166,7 @@ create reusable UI patterns without heavy content production.
 
 ### Trail Trap Arena
 
-- Number: 042
+- Number: 009
 - ID: game-trail-trap-arena
 - Category: local party arcade.
 - Core loop: steer continuously, leave a dangerous trail, dodge gaps and hazards,
@@ -785,7 +185,7 @@ create reusable UI patterns without heavy content production.
 
 ### Sheep Escape
 
-- Number: 043
+- Number: 010
 - ID: game-sheep-escape
 - Category: asymmetric chase game.
 - Core loop: runners evade hunters, place temporary obstacles, rescue captured
@@ -804,7 +204,7 @@ create reusable UI patterns without heavy content production.
 
 ### Knockback Wizards
 
-- Number: 044
+- Number: 011
 - ID: game-knockback-wizards
 - Category: physics arena combat.
 - Core loop: cast spells, build knockback damage, and push opponents out of a
@@ -823,7 +223,7 @@ create reusable UI patterns without heavy content production.
 
 ### Party Map Collection
 
-- Number: 045
+- Number: 012
 - ID: game-party-map-collection
 - Category: multiplayer minigame compilation.
 - Core loop: rotate through short games, reuse one player controller, score each
@@ -843,7 +243,7 @@ create reusable UI patterns without heavy content production.
 
 ### Tetris-Like Falling Blocks
 
-- Number: 046
+- Number: 013
 - ID: game-tetris-like-falling-blocks
 - Category: grid puzzle.
 - Core loop: rotate and place falling pieces, clear lines, survive speedups.
@@ -858,7 +258,7 @@ create reusable UI patterns without heavy content production.
 
 ### Sokoban
 
-- Number: 047
+- Number: 014
 - ID: game-sokoban
 - Category: grid puzzle.
 - Core loop: push boxes onto goals without trapping them.
@@ -873,7 +273,7 @@ create reusable UI patterns without heavy content production.
 
 ### Minesweeper
 
-- Number: 048
+- Number: 015
 - ID: game-minesweeper
 - Category: logic puzzle.
 - Core loop: reveal cells, infer mine locations, flag risks.
@@ -887,7 +287,7 @@ create reusable UI patterns without heavy content production.
 
 ### Match-3
 
-- Number: 049
+- Number: 016
 - ID: game-match-3
 - Category: puzzle.
 - Core loop: swap tiles, make matches, clear goals, chain reactions.
@@ -901,7 +301,7 @@ create reusable UI patterns without heavy content production.
 
 ### Pac-Maze Chase
 
-- Number: 050
+- Number: 017
 - ID: game-pac-maze-chase
 - Category: maze action.
 - Core loop: collect pellets, avoid enemies, use power states.
@@ -916,7 +316,7 @@ create reusable UI patterns without heavy content production.
 
 ### Checkers
 
-- Number: 051
+- Number: 018
 - ID: game-checkers
 - Category: board game.
 - Core loop: move diagonally, capture pieces, promote kings, win by elimination.
@@ -931,7 +331,7 @@ create reusable UI patterns without heavy content production.
 
 ### Chess-Lite
 
-- Number: 052
+- Number: 019
 - ID: game-chess-lite
 - Category: board tactics.
 - Core loop: move asymmetric pieces, threaten objectives, checkmate or capture.
@@ -946,7 +346,7 @@ create reusable UI patterns without heavy content production.
 
 ### Grid Tactics Duel
 
-- Number: 053
+- Number: 020
 - ID: game-grid-tactics-duel
 - Category: tactics.
 - Core loop: move units, choose actions, manage range and turn order.
@@ -960,7 +360,7 @@ create reusable UI patterns without heavy content production.
 
 ### Compact Tactics Campaign
 
-- Number: 054
+- Number: 021
 - ID: game-compact-tactics-campaign
 - Category: turn-based army tactics.
 - Core loop: command a small army, capture properties or control points, manage
@@ -979,7 +379,7 @@ create reusable UI patterns without heavy content production.
 
 ### Squad Attrition
 
-- Number: 055
+- Number: 022
 - ID: game-squad-attrition
 - Category: tactical battlefield survival.
 - Core loop: position soldiers, survive unpredictable attacks, preserve
@@ -998,7 +398,7 @@ create reusable UI patterns without heavy content production.
 
 ### Trench Commander
 
-- Number: 056
+- Number: 023
 - ID: game-trench-commander
 - Category: lane-based tactical strategy.
 - Core loop: deploy squads, maintain morale, spend command abilities, and push
@@ -1017,7 +417,7 @@ create reusable UI patterns without heavy content production.
 
 ### Planet Swarm
 
-- Number: 057
+- Number: 024
 - ID: game-planet-swarm
 - Category: minimalist real-time strategy.
 - Core loop: transfer fleets between planets, capture neutral nodes, and
@@ -1036,7 +436,7 @@ create reusable UI patterns without heavy content production.
 
 ### Card Battler
 
-- Number: 058
+- Number: 025
 - ID: game-card-battler
 - Category: strategy cards.
 - Core loop: draw cards, spend energy, play effects, defeat an enemy.
@@ -1051,7 +451,7 @@ create reusable UI patterns without heavy content production.
 
 ### Flappy Bird-Like
 
-- Number: 059
+- Number: 026
 - ID: game-flappy-bird-like
 - Category: one-button arcade.
 - Core loop: tap to flap, pass obstacles, survive as long as possible.
@@ -1065,7 +465,7 @@ create reusable UI patterns without heavy content production.
 
 ### Side-Scrolling Platformer
 
-- Number: 060
+- Number: 027
 - ID: game-side-scrolling-platformer
 - Category: platform action.
 - Core loop: run, jump, avoid hazards, reach the exit.
@@ -1079,7 +479,7 @@ create reusable UI patterns without heavy content production.
 
 ### Guide And Traverse
 
-- Number: 061
+- Number: 028
 - ID: game-guide-and-traverse
 - Category: co-op platform puzzle.
 - Core loop: players cross obstacle courses while a rotating guide role places
@@ -1099,7 +499,7 @@ create reusable UI patterns without heavy content production.
 
 ### Platform Circuit
 
-- Number: 062
+- Number: 029
 - ID: game-platform-circuit
 - Category: competitive platform racing.
 - Core loop: race through obstacle courses, use temporary items, hit
@@ -1118,7 +518,7 @@ create reusable UI patterns without heavy content production.
 
 ### Top-Down Arena
 
-- Number: 063
+- Number: 030
 - ID: game-top-down-arena
 - Category: action combat.
 - Core loop: move, aim, attack enemies, survive waves and collect pickups.
@@ -1132,7 +532,7 @@ create reusable UI patterns without heavy content production.
 
 ### Co-Op Arena Survival
 
-- Number: 064
+- Number: 031
 - ID: game-co-op-arena-survival
 - Category: co-op arena survival.
 - Core loop: survive enemy waves with teammates, collect drops, place traps, and
@@ -1153,7 +553,7 @@ create reusable UI patterns without heavy content production.
 
 ### Last Night Defence
 
-- Number: 065
+- Number: 032
 - ID: game-last-night-defence
 - Category: survival management.
 - Core loop: assign survivors to scavenge during the day, spend supplies on
@@ -1173,7 +573,7 @@ create reusable UI patterns without heavy content production.
 
 ### Destructible Arena Shooter
 
-- Number: 066
+- Number: 033
 - ID: game-destructible-arena-shooter
 - Category: physics arena shooter.
 - Core loop: use fast jet movement, tunnel through terrain, collect weapons, and
@@ -1194,7 +594,7 @@ create reusable UI patterns without heavy content production.
 
 ### Bubble Evolution
 
-- Number: 067
+- Number: 034
 - ID: game-bubble-evolution
 - Category: exploratory twin-stick shooter.
 - Core loop: clear connected arenas, collect energy, evolve a modular vehicle,
@@ -1213,7 +613,7 @@ create reusable UI patterns without heavy content production.
 
 ### Zelda-Like Room
 
-- Number: 068
+- Number: 035
 - ID: game-zelda-like-room
 - Category: top-down adventure.
 - Core loop: explore a room, fight enemies, use keys or switches, exit.
@@ -1227,7 +627,7 @@ create reusable UI patterns without heavy content production.
 
 ### Lunar Lander
 
-- Number: 069
+- Number: 036
 - ID: game-lunar-lander
 - Category: physics arcade.
 - Core loop: control thrust, manage fuel, land softly on a target.
@@ -1242,7 +642,7 @@ create reusable UI patterns without heavy content production.
 
 ### Deep Drill Mining
 
-- Number: 070
+- Number: 037
 - ID: game-deep-drill-mining
 - Category: mining and upgrade loop.
 - Core loop: enter an asteroid or cave, dig downward, collect resources, manage
@@ -1262,7 +662,7 @@ create reusable UI patterns without heavy content production.
 
 ### Pinball Toy
 
-- Number: 071
+- Number: 038
 - ID: game-pinball-toy
 - Category: physics toy.
 - Core loop: launch a ball, use flippers, hit targets, chase score.
@@ -1276,7 +676,7 @@ create reusable UI patterns without heavy content production.
 
 ### Mini-Golf
 
-- Number: 072
+- Number: 039
 - ID: game-mini-golf
 - Category: physics puzzle.
 - Core loop: aim shots, manage power, finish holes in few strokes.
@@ -1290,7 +690,7 @@ create reusable UI patterns without heavy content production.
 
 ### Fishing Loop
 
-- Number: 073
+- Number: 040
 - ID: game-fishing-loop
 - Category: timing and collection.
 - Core loop: cast, wait, react to a bite, reel with timing, collect fish.
@@ -1304,7 +704,7 @@ create reusable UI patterns without heavy content production.
 
 ### Tiny City Sim
 
-- Number: 074
+- Number: 041
 - ID: game-tiny-city-sim
 - Category: management simulation.
 - Core loop: place buildings, generate resources, solve simple needs.
@@ -1318,7 +718,7 @@ create reusable UI patterns without heavy content production.
 
 ### Reclaim The City
 
-- Number: 075
+- Number: 042
 - ID: game-reclaim-the-city
 - Category: turn-based survival management.
 - Core loop: secure city blocks, assign survivors, gather supplies, manage
@@ -1338,7 +738,7 @@ create reusable UI patterns without heavy content production.
 
 ### Organic Asteroid Garden
 
-- Number: 076
+- Number: 043
 - ID: game-organic-asteroid-garden
 - Category: ambient strategy simulation.
 - Core loop: seed asteroids, grow organisms, customize traits, and spread
@@ -1357,7 +757,7 @@ create reusable UI patterns without heavy content production.
 
 ### Tower Defense
 
-- Number: 077
+- Number: 044
 - ID: game-tower-defense
 - Category: strategy defense.
 - Core loop: place towers, stop waves, earn and spend resources.
@@ -1372,7 +772,7 @@ create reusable UI patterns without heavy content production.
 
 ### Open-Field Tower Defense
 
-- Number: 078
+- Number: 045
 - ID: game-open-field-tower-defense
 - Category: path-shaping tower defense.
 - Core loop: place towers on an open field to create the enemy path, survive
@@ -1391,7 +791,7 @@ create reusable UI patterns without heavy content production.
 
 ### Gem Fusion Defence
 
-- Number: 079
+- Number: 046
 - ID: game-gem-fusion-defence
 - Category: modular tower defense.
 - Core loop: combine gems with different properties, socket them into towers,
@@ -1410,7 +810,7 @@ create reusable UI patterns without heavy content production.
 
 ### Liquid Corruption
 
-- Number: 080
+- Number: 047
 - ID: game-liquid-corruption
 - Category: terrain-control strategy.
 - Core loop: construct networks and weapons to contain a continuously spreading
@@ -1430,7 +830,7 @@ create reusable UI patterns without heavy content production.
 
 ### Competitive Lane Defense
 
-- Number: 081
+- Number: 048
 - ID: game-competitive-lane-defense
 - Category: competitive tower defense.
 - Core loop: build defenses in your lane, send enemies to pressure opponents,
@@ -1451,7 +851,7 @@ create reusable UI patterns without heavy content production.
 
 ### Castle Autowar
 
-- Number: 082
+- Number: 049
 - ID: game-castle-autowar
 - Category: competitive auto-battler strategy.
 - Core loop: construct unit-producing buildings, tune an economy, and watch
@@ -1470,7 +870,7 @@ create reusable UI patterns without heavy content production.
 
 ### Builders Vs Hunters
 
-- Number: 083
+- Number: 050
 - ID: game-builders-vs-hunters
 - Category: asymmetric strategy defense.
 - Core loop: builders directly control units, generate credits, place and
@@ -1498,7 +898,7 @@ create reusable UI patterns without heavy content production.
 
 ### Vampire Siege
 
-- Number: 084
+- Number: 051
 - ID: game-vampire-siege
 - Category: asymmetric base defense.
 - Core loop: survivors build fortified economies through the day while vampires
@@ -1519,7 +919,7 @@ create reusable UI patterns without heavy content production.
 
 ### Island Titan
 
-- Number: 085
+- Number: 052
 - ID: game-island-titan
 - Category: asymmetric strategy survival.
 - Core loop: specialized builder factions expand across islands, bridge resource
@@ -1539,7 +939,7 @@ create reusable UI patterns without heavy content production.
 
 ### Royal Capture Siege
 
-- Number: 086
+- Number: 053
 - ID: game-royal-capture-siege
 - Category: class-based team objective.
 - Core loop: compact 4v4 or 6v6 teams choose roles, gather resources, upgrade
@@ -1567,7 +967,7 @@ create reusable UI patterns without heavy content production.
 
 ### Missile Command-Like
 
-- Number: 087
+- Number: 054
 - ID: game-missile-command-like
 - Category: arcade defense.
 - Core loop: intercept incoming missiles before they hit cities.
@@ -1581,7 +981,7 @@ create reusable UI patterns without heavy content production.
 
 ### Centipede-Like
 
-- Number: 088
+- Number: 055
 - ID: game-centipede-like
 - Category: arcade shooter.
 - Core loop: shoot segmented enemies while avoiding descending threats.
@@ -1595,7 +995,7 @@ create reusable UI patterns without heavy content production.
 
 ### Rhythm Tapper
 
-- Number: 089
+- Number: 056
 - ID: game-rhythm-tapper
 - Category: rhythm.
 - Core loop: press inputs on beat, maintain combo, finish a song segment.
@@ -1609,7 +1009,7 @@ create reusable UI patterns without heavy content production.
 
 ### Memory Cards
 
-- Number: 090
+- Number: 057
 - ID: game-memory-cards
 - Category: casual puzzle.
 - Core loop: flip cards, remember positions, match pairs quickly.
@@ -1623,7 +1023,7 @@ create reusable UI patterns without heavy content production.
 
 ### Simon Pattern
 
-- Number: 091
+- Number: 058
 - ID: game-simon-pattern
 - Category: memory arcade.
 - Core loop: watch a sequence, repeat it, survive longer patterns.
@@ -1636,7 +1036,7 @@ create reusable UI patterns without heavy content production.
 
 ### Word Grid
 
-- Number: 092
+- Number: 059
 - ID: game-word-grid
 - Category: word puzzle.
 - Core loop: find words in a grid under a timer or move limit.
@@ -1650,7 +1050,7 @@ create reusable UI patterns without heavy content production.
 
 ### Roguelike Room Crawler
 
-- Number: 093
+- Number: 060
 - ID: game-roguelike-room-crawler
 - Category: turn-based dungeon.
 - Core loop: move on a grid, fight enemies, collect items, survive rooms.
@@ -1664,7 +1064,7 @@ create reusable UI patterns without heavy content production.
 
 ### Stealth Patrol Maze
 
-- Number: 094
+- Number: 061
 - ID: game-stealth-patrol-maze
 - Category: stealth puzzle.
 - Core loop: move through patrol routes, avoid sight cones, reach objective.
@@ -1678,7 +1078,7 @@ create reusable UI patterns without heavy content production.
 
 ### Racing Time Trial
 
-- Number: 095
+- Number: 062
 - ID: game-racing-time-trial
 - Category: racing.
 - Core loop: drive laps, hit checkpoints, improve time.
@@ -1692,7 +1092,7 @@ create reusable UI patterns without heavy content production.
 
 ### Modular Battleships
 
-- Number: 096
+- Number: 063
 - ID: game-modular-battleships
 - Category: lane-based vehicle combat.
 - Core loop: pilot a 2D ship through lanes, earn credits, buy weapons and
@@ -1713,7 +1113,7 @@ create reusable UI patterns without heavy content production.
 
 ### Marble Maze
 
-- Number: 097
+- Number: 064
 - ID: game-marble-maze
 - Category: physics dexterity.
 - Core loop: tilt or steer a ball through a maze without falling.
@@ -1727,7 +1127,7 @@ create reusable UI patterns without heavy content production.
 
 ### Physics Stacker
 
-- Number: 098
+- Number: 065
 - ID: game-physics-stacker
 - Category: physics puzzle.
 - Core loop: drop shapes, build a stable tower, meet height or balance goals.
@@ -1742,7 +1142,7 @@ create reusable UI patterns without heavy content production.
 
 ### Conveyor Factory Puzzle
 
-- Number: 099
+- Number: 066
 - ID: game-conveyor-factory-puzzle
 - Category: automation puzzle.
 - Core loop: place conveyors and machines to route items to goals.
@@ -1757,7 +1157,7 @@ create reusable UI patterns without heavy content production.
 
 ### Inventory Shop Demo
 
-- Number: 100
+- Number: 067
 - ID: game-inventory-shop-demo
 - Category: economy and UI.
 - Core loop: buy, sell, equip, and compare items under a simple budget.
@@ -1773,7 +1173,7 @@ create reusable UI patterns without heavy content production.
 
 ### Dialogue Choice Scene
 
-- Number: 101
+- Number: 068
 - ID: game-dialogue-choice-scene
 - Category: narrative interaction.
 - Core loop: read dialogue, choose responses, branch to outcomes.
@@ -1788,7 +1188,7 @@ create reusable UI patterns without heavy content production.
 
 ### Cooking Order Dash
 
-- Number: 102
+- Number: 069
 - ID: game-cooking-order-dash
 - Category: time-management.
 - Core loop: read orders, prepare ingredients, deliver before timers expire.
@@ -1802,7 +1202,7 @@ create reusable UI patterns without heavy content production.
 
 ### Endless Runner
 
-- Number: 103
+- Number: 070
 - ID: game-endless-runner
 - Category: arcade platform.
 - Core loop: dodge obstacles, collect points, survive increasing speed.
@@ -1816,7 +1216,7 @@ create reusable UI patterns without heavy content production.
 
 ### Grappling Hook Room
 
-- Number: 104
+- Number: 071
 - ID: game-grappling-hook-room
 - Category: movement prototype.
 - Core loop: swing through a room using anchors and momentum.
@@ -1830,7 +1230,7 @@ create reusable UI patterns without heavy content production.
 
 ### Light Reflection Puzzle
 
-- Number: 105
+- Number: 072
 - ID: game-light-reflection-puzzle
 - Category: spatial puzzle.
 - Core loop: rotate mirrors to guide beams into targets.
@@ -1845,7 +1245,7 @@ create reusable UI patterns without heavy content production.
 
 ### Train Track Planner
 
-- Number: 106
+- Number: 073
 - ID: game-train-track-planner
 - Category: route puzzle.
 - Core loop: place track pieces to guide trains safely to stations.
@@ -1860,7 +1260,7 @@ create reusable UI patterns without heavy content production.
 
 ### Paint Territory Arena
 
-- Number: 107
+- Number: 074
 - ID: game-paint-territory-arena
 - Category: area control.
 - Core loop: move around, paint tiles, avoid threats, claim more area.
@@ -1874,7 +1274,7 @@ create reusable UI patterns without heavy content production.
 
 ### Dice Tactics Puzzle
 
-- Number: 108
+- Number: 075
 - ID: game-dice-tactics-puzzle
 - Category: turn-based puzzle.
 - Core loop: roll or move dice units, use top-face values to solve combat or
@@ -1889,7 +1289,7 @@ create reusable UI patterns without heavy content production.
 
 ### Bubble Shooter
 
-- Number: 109
+- Number: 076
 - ID: game-bubble-shooter
 - Category: aiming puzzle.
 - Core loop: aim bubbles, match colors, clear the ceiling before it descends.
@@ -1903,7 +1303,7 @@ create reusable UI patterns without heavy content production.
 
 ### Typing Defense
 
-- Number: 110
+- Number: 077
 - ID: game-typing-defense
 - Category: typing action.
 - Core loop: type words to defeat approaching enemies before they reach base.
@@ -1918,7 +1318,7 @@ create reusable UI patterns without heavy content production.
 
 ### Resource Clicker
 
-- Number: 111
+- Number: 078
 - ID: game-resource-clicker
 - Category: incremental systems.
 - Core loop: click or automate resource generation, buy upgrades, watch rates.
@@ -1934,7 +1334,7 @@ create reusable UI patterns without heavy content production.
 
 ### Boss Pattern Trainer
 
-- Number: 112
+- Number: 079
 - ID: game-boss-pattern-trainer
 - Category: action dodging.
 - Core loop: dodge telegraphed attacks, learn patterns, survive phases.
@@ -1946,3 +1346,603 @@ create reusable UI patterns without heavy content production.
 - Stretch features: multiple patterns, difficulty toggles, replay analysis.
 - Expansion hooks: AI boss patterns; local co-op dodge; hosted challenge seed.
 - Effort: 3 days. Scores: Learning 5, UI 4, Complexity 4, Reuse 5.
+
+## Advanced Online And Persistent Concepts
+
+These ideas are larger than the normal one-to-three-day demo target. Keep them
+separate from the main catalog until the project has stronger Godot conventions,
+save/load patterns, and networking experiments.
+
+### Sector Raiders
+
+- Number: 080
+- ID: game-sector-raiders
+- Category: persistent space action RPG.
+- Core loop: travel between sectors, fight enemies or players, gather cargo, and
+  upgrade a ship over repeated sessions.
+- Godot concepts: top-down ship movement, projectile combat, sector portals,
+  equipment resources, save data, faction zones.
+- Menu/UI focus: ship fitting, minimap, cargo inventory, faction status, mission
+  tracker, station services.
+- V1 features: three sectors, one station, two enemy types, cargo pickups, one
+  upgrade path.
+- Stretch features: PvP zones, bosses, clans, territory control, persistent
+  economy.
+- Expansion hooks: AI wingmen; local arena mode; hosted persistent sector
+  server.
+- Effort: 4-6 weeks. Scores: Learning 5, UI 5, Complexity 5, Reuse 5.
+
+### Scrap Galaxy
+
+- Number: 081
+- ID: game-scrap-galaxy
+- Category: cooperative space action RPG.
+- Core loop: explore planets, fight strange enemies, collect scrap, experiment
+  with weapons, and improve a ship.
+- Godot concepts: physics movement, procedural loot, weapon modifiers, enemy
+  states, boss behaviours, co-op authority boundaries.
+- Menu/UI focus: inventory grid, weapon comparison, ship stats, galaxy map,
+  co-op ready state.
+- V1 features: two planets, four weapons, equipment upgrades, one cooperative
+  boss slice.
+- Stretch features: procedural weapons, crafting, exotic planets, trading,
+  hosted co-op galaxy.
+- Expansion hooks: AI companion ships; local split-screen combat; hosted co-op
+  galaxy.
+- Effort: 4-6 weeks. Scores: Learning 5, UI 4, Complexity 5, Reuse 5.
+
+### Fleet Captain
+
+- Number: 082
+- ID: game-fleet-captain
+- Category: fleet-management action RPG.
+- Core loop: pilot one ship, command support vessels, complete missions, and
+  improve the fleet roster.
+- Godot concepts: steering behaviours, formations, command systems, equipment
+  loadouts, mission data, save data.
+- Menu/UI focus: fleet roster, tactical commands, ship fitting, mission log,
+  follower status.
+- V1 features: player ship, two AI followers, three missions, basic equipment
+  progression.
+- Stretch features: captured ships, specialist crew, fleet battles, station
+  ownership.
+- Expansion hooks: AI captain personalities; local fleet duels; hosted faction
+  warfare.
+- Effort: 3-5 weeks. Scores: Learning 5, UI 5, Complexity 5, Reuse 5.
+
+### Frontier Trader
+
+- Number: 083
+- ID: game-frontier-trader
+- Category: persistent trading and exploration.
+- Core loop: buy goods, travel between systems, react to prices, avoid pirates,
+  and grow a trading route.
+- Godot concepts: economic simulation, graph navigation, event systems,
+  save/load, data-driven markets, route planning.
+- Menu/UI focus: market screen, route planner, cargo hold, ship status, price
+  history.
+- V1 features: six systems, four commodities, dynamic prices, fuel costs, basic
+  piracy events.
+- Stretch features: manufacturing, player markets, corporations, political
+  borders.
+- Expansion hooks: AI traders; asynchronous local simulation; hosted shared
+  economy.
+- Effort: 2-4 weeks. Scores: Learning 5, UI 5, Complexity 4, Reuse 5.
+
+### Sector Arena
+
+- Number: 084
+- ID: game-sector-arena
+- Category: online arcade space combat.
+- Core loop: enter an arena, change ship classes, capture objectives, and
+  destroy opponents in short team matches.
+- Godot concepts: projectiles, team logic, respawning, arena boundaries,
+  objective ownership, multiplayer prediction.
+- Menu/UI focus: scoreboard, class selector, radar, objective indicators, match
+  results.
+- V1 features: one arena, three ship classes, bot team deathmatch, one capture
+  point mode.
+- Stretch features: persistent rankings, large maps, custom servers, community
+  arenas.
+- Expansion hooks: bot opponents; local LAN matches; hosted dedicated servers.
+- Effort: 3-5 weeks. Scores: Learning 5, UI 3, Complexity 5, Reuse 5.
+
+### Fleet Clockwork
+
+- Number: 085
+- ID: game-fleet-clockwork
+- Category: asynchronous empire strategy.
+- Core loop: construct buildings, research technology, dispatch fleets, and
+  expand to new planets through timed actions.
+- Godot concepts: timed jobs, offline progression, resource simulation,
+  database-friendly persistence, reports.
+- Menu/UI focus: build queues, research tree, fleet planner, reports inbox,
+  planet overview.
+- V1 features: one planet, six buildings, three ships, timed expeditions,
+  accelerated local clock.
+- Stretch features: alliances, espionage, seasonal galaxies, fleet interception.
+- Expansion hooks: AI rival empires; local accelerated mode; hosted persistent
+  universe.
+- Effort: 2-4 weeks. Scores: Learning 5, UI 5, Complexity 4, Reuse 4.
+
+### Crewship
+
+- Number: 086
+- ID: game-crewship
+- Category: cooperative spaceship management.
+- Core loop: players operate ship stations, travel, fight, route power, and
+  repair damage under pressure.
+- Godot concepts: shared ship state, interaction stations, subsystem health,
+  minigames, role-specific controls, multiplayer authority.
+- Menu/UI focus: cockpit stations, power routing, damage report, navigation map,
+  role prompts.
+- V1 features: pilot, gunner, and engineer stations; one ship; three short
+  missions.
+- Stretch features: boarding, trading, crew progression, larger ships.
+- Expansion hooks: AI crew members; strong local co-op; hosted four-player
+  missions.
+- Effort: 3-5 weeks. Scores: Learning 5, UI 5, Complexity 5, Reuse 5.
+
+### Shared Platform World
+
+- Number: 087
+- ID: game-shared-platform-world
+- Category: collaborative building platformer.
+- Core loop: build a level while other players explore, solve, and modify it in
+  real time.
+- Godot concepts: multiplayer editing, tile synchronization, permissions,
+  persistent rooms, platform controller reuse.
+- Menu/UI focus: building palette, player list, permissions, world browser,
+  save/publish flow.
+- V1 features: shared tile placement, platforming, saved rooms, four-player
+  local or LAN-style session.
+- Stretch features: logic blocks, ownership, public worlds, moderation tools.
+- Expansion hooks: AI building assistant; local collaborative mode; hosted
+  persistent worlds.
+- Effort: 3-5 weeks. Scores: Learning 5, UI 5, Complexity 5, Reuse 5.
+
+### Slow Galactic Diplomacy
+
+- Number: 088
+- ID: game-slow-galactic-diplomacy
+- Category: asynchronous multiplayer strategy.
+- Core loop: expand across stars, negotiate alliances, issue orders, and watch
+  them resolve over long turns.
+- Godot concepts: persistent state, scheduled actions, messaging, fog of war,
+  map graph data.
+- Menu/UI focus: galaxy map, diplomacy inbox, order planner, event timeline,
+  alliance status.
+- V1 features: four-player local accelerated galaxy, fleet movement, economy,
+  private messages.
+- Stretch features: espionage, treaties, custom victory conditions, observers.
+- Expansion hooks: AI empires; local accelerated campaigns; hosted week-long
+  matches.
+- Effort: 3-5 weeks. Scores: Learning 5, UI 5, Complexity 5, Reuse 4.
+
+### Social Dungeon Hub
+
+- Number: 089
+- ID: game-social-dungeon-hub
+- Category: lightweight social action RPG.
+- Core loop: meet players in a shared town, form groups, enter short dungeons,
+  collect loot, and return to upgrade.
+- Godot concepts: multiplayer lobbies, instancing, inventory, dialogue, combat
+  states, party formation.
+- Menu/UI focus: chat, party panel, equipment, quest board, dungeon browser,
+  loot results.
+- V1 features: one town, one dungeon, three classes, basic loot, AI party fill.
+- Stretch features: guild halls, trading, rotating events, player housing.
+- Expansion hooks: AI party members; local dungeon mode; hosted shared town.
+- Effort: 5-8 weeks. Scores: Learning 5, UI 5, Complexity 5, Reuse 5.
+
+### Arcade Club World
+
+- Number: 090
+- ID: game-arcade-club-world
+- Category: social world and minigame hub.
+- Core loop: explore a shared plaza, customize a character, enter minigames, and
+  accumulate social progression.
+- Godot concepts: avatar customization, scene portals, minigame framework,
+  persistent profiles, activity routing.
+- Menu/UI focus: wardrobe, friends list, town map, activity browser, tournament
+  panel.
+- V1 features: shared plaza slice, avatar customization, three local minigames,
+  profile save data.
+- Stretch features: housing, trading, seasonal events, player-hosted
+  tournaments.
+- Expansion hooks: AI town characters; strong local minigames; hosted social
+  hub.
+- Effort: 4-6 weeks. Scores: Learning 5, UI 5, Complexity 5, Reuse 5.
+
+## Advanced 3D And N64-Inspired Concepts
+
+These ideas are larger 3D, XR, or local multiplayer concepts built around one
+memorable interaction: climbing, driving, photographing, grappling, piloting,
+destroying, or exploring compact worlds.
+
+### Jungle Clamber VR
+
+- Number: 091
+- ID: game-jungle-clamber-vr
+- Category: VR movement collectathon.
+- Core loop: climb, swing, launch, grab, throw, and break objects through compact
+  jungle playgrounds while unlocking movement forms and meaningful shortcuts.
+- Godot concepts: OpenXR, hand locomotion, climbing surfaces, grab interactions,
+  comfort options, collectible tracking, checkpointing.
+- Menu/UI focus: wrist-mounted map, ability bracelets, collectible journal,
+  comfort settings, movement gain options.
+- V1 features: one jungle hub, three movement styles, 30 meaningful
+  collectibles, one boss chase, seated or stick-locomotion fallback.
+- Stretch features: four-player co-op, character archetypes, mine-cart sections,
+  underwater areas, time trials.
+- Expansion hooks: AI animal companions; local non-XR play is limited; hosted
+  co-op expeditions and races are a long-term fit.
+- Effort: 6-10 weeks. Scores: Learning 5, UI 4, Complexity 5, Reuse 5.
+
+### Pocket Collectathon
+
+- Number: 092
+- ID: game-pocket-collectathon
+- Category: compact 3D platform adventure.
+- Core loop: enter small themed worlds, learn movement combinations, defeat
+  bosses, and collect keys that transform the hub.
+- Godot concepts: third-person controller, spring-arm camera, moving platforms,
+  abilities, collectibles, world-state saving.
+- Menu/UI focus: world map, move list, collection journal, accessibility
+  controls, hub progress.
+- V1 features: one hub, three levels, five movement abilities, three bosses.
+- Stretch features: character transformations, co-op, challenge variants,
+  secret endings.
+- Expansion hooks: AI companion hints; local split-screen; hosted speedrun
+  ghosts.
+- Effort: 4-7 weeks. Scores: Learning 5, UI 3, Complexity 4, Reuse 5.
+
+### Creature Crew
+
+- Number: 093
+- ID: game-creature-crew
+- Category: creature-possession puzzle platformer.
+- Core loop: take control of different robotic animals and use their unique
+  bodies to solve environmental puzzles.
+- Godot concepts: character possession, shared input interfaces, creature
+  abilities, physics interactions, state persistence, puzzle gates.
+- Menu/UI focus: creature scanner, ability display, area objectives, collection
+  catalogue.
+- V1 features: six creatures, one open facility, ten puzzles, one escape
+  sequence.
+- Stretch features: creature combinations, stealth areas, multiplayer possession
+  races.
+- Expansion hooks: AI-controlled abandoned creatures; local co-op; hosted puzzle
+  challenges.
+- Effort: 3-5 weeks. Scores: Learning 5, UI 3, Complexity 4, Reuse 5.
+
+### Demolition Convoy
+
+- Number: 094
+- ID: game-demolition-convoy
+- Category: vehicle destruction puzzle.
+- Core loop: clear a route for an unstoppable convoy by destroying buildings
+  with specialized vehicles before time runs out.
+- Godot concepts: vehicle controllers, destructible structures, chained physics
+  events, route timers, mission scoring.
+- Menu/UI focus: convoy map, destruction percentage, vehicle selector, route
+  warnings, medal times.
+- V1 features: one vehicle, one destructible neighbourhood, one moving convoy,
+  modular buildings, medal times.
+- Stretch features: four vehicles, collapsing bridges, cooperative crews, city
+  editor, dynamic disasters.
+- Expansion hooks: AI convoy driver; strong local score competition; hosted
+  daily demolition maps.
+- Effort: 3-5 weeks. Scores: Learning 5, UI 3, Complexity 4, Reuse 5.
+
+### Temporal Outbreak
+
+- Number: 095
+- ID: game-temporal-outbreak
+- Category: open-zone alien survival.
+- Core loop: travel through a threatened region, commandeer vehicles, rescue
+  civilians, and stop timed alien harvest events.
+- Godot concepts: open-zone streaming, vehicle entry, event scheduling, civilian
+  AI, enemy spawning, regional state.
+- Menu/UI focus: regional map, outbreak meter, vehicle status, rescue tracker,
+  event alerts.
+- V1 features: one rural region, four vehicles, three alien types, five timed
+  events.
+- Stretch features: different historical eras, large alien bosses, cooperative
+  patrols.
+- Expansion hooks: AI rescue squads; limited local play; hosted cooperative
+  regions.
+- Effort: 5-8 weeks. Scores: Learning 5, UI 4, Complexity 5, Reuse 5.
+
+### Jetpack Rangers
+
+- Number: 096
+- ID: game-jetpack-rangers
+- Category: third-person cooperative shooter.
+- Core loop: clear alien-infested areas, rescue captives, use jetpacks to reach
+  hidden routes, and defeat bosses.
+- Godot concepts: third-person aiming, lock-on targeting, enemy navigation,
+  jetpack physics, cooperative revival, rescue objectives.
+- Menu/UI focus: weapon wheel, rescue tracker, mission map, character loadout,
+  revive prompts.
+- V1 features: three characters, four weapons, one planet, one boss, rescue
+  objectives.
+- Stretch features: local co-op, companion creatures, branching planets, vehicle
+  sections.
+- Expansion hooks: AI squadmates; local split-screen; hosted three-player
+  campaigns.
+- Effort: 4-7 weeks. Scores: Learning 5, UI 3, Complexity 5, Reuse 5.
+
+### Toybox Stunt Park
+
+- Number: 097
+- ID: game-toybox-stunt-park
+- Category: physics platform sandbox.
+- Core loop: manipulate objects, operate strange vehicles, and complete
+  stunt-based puzzles in a compact amusement park.
+- Godot concepts: rigid-body interaction, ropes, pulleys, vehicles, physical
+  switches, reusable puzzle components.
+- Menu/UI focus: stunt checklist, vehicle selector, collectible inventions,
+  reset controls.
+- V1 features: one amusement park, three vehicles, fifteen physics challenges.
+- Stretch features: level editor, cooperative puzzles, destructible attractions.
+- Expansion hooks: AI challenge designer; local shared-screen play; hosted
+  player-built parks.
+- Effort: 3-5 weeks. Scores: Learning 5, UI 3, Complexity 5, Reuse 5.
+
+### Wildlife Lens
+
+- Number: 098
+- ID: game-wildlife-lens
+- Category: photography exploration.
+- Core loop: travel through habitats, observe creature behaviour, and photograph
+  rare interactions for research requests.
+- Godot concepts: spline movement, creature schedules, scoring regions, camera
+  capture, behavioural state machines.
+- Menu/UI focus: camera HUD, photo album, research requests, species catalogue,
+  route select.
+- V1 features: one route, twelve creatures, photo scoring, repeatable day and
+  night variants.
+- Stretch features: free-roaming expeditions, bait tools, environmental changes,
+  shared galleries.
+- Expansion hooks: AI-generated research assignments; local photo comparison;
+  hosted weekly photography contests.
+- Effort: 2-4 weeks. Scores: Learning 5, UI 5, Complexity 3, Reuse 4.
+
+### Expedition Kart World
+
+- Number: 099
+- ID: game-expedition-kart-world
+- Category: adventure racing.
+- Core loop: explore a hub, discover races, defeat track champions, and unlock
+  new vehicles.
+- Godot concepts: kart physics, hovercraft and aircraft controllers, checkpoint
+  systems, hub progression, boss races.
+- Menu/UI focus: vehicle selection, world map, trophy cabinet, time-trial
+  ghosts.
+- V1 features: one hub, six tracks, kart and hovercraft, one boss race.
+- Stretch features: planes, cooperative adventure, track editor, vehicle
+  upgrades.
+- Expansion hooks: racing bots; excellent local multiplayer; hosted time trials.
+- Effort: 4-7 weeks. Scores: Learning 5, UI 4, Complexity 5, Reuse 5.
+
+### Backroad Battle Racing
+
+- Number: 100
+- ID: game-backroad-battle-racing
+- Category: exploration-focused arcade racing.
+- Core loop: race through long environmental courses while finding shortcuts,
+  secrets, and alternate routes.
+- Godot concepts: arcade vehicle physics, branching checkpoints, environmental
+  destruction, opponent AI, route discovery.
+- Menu/UI focus: course map, shortcut discoveries, vehicle garage, event
+  selection.
+- V1 features: three long tracks, four cars, shortcuts, local split-screen.
+- Stretch features: weather, chase events, stunt collectibles, track variations.
+- Expansion hooks: AI racers; excellent local multiplayer; hosted ghost
+  competitions.
+- Effort: 3-5 weeks. Scores: Learning 5, UI 3, Complexity 4, Reuse 5.
+
+### Mountain Mischief
+
+- Number: 101
+- ID: game-mountain-mischief
+- Category: party snowboarding.
+- Core loop: race down mountains, perform tricks, and interfere with opponents
+  using items and environmental abilities.
+- Godot concepts: slope physics, trick detection, race checkpoints, item
+  systems, terrain generation.
+- Menu/UI focus: trick meter, race position, equipment shop, mountain map.
+- V1 features: three courses, four riders, tricks, six items.
+- Stretch features: mountain hub, avalanche events, board customization, course
+  editor.
+- Expansion hooks: racing bots; excellent local multiplayer; hosted seasonal
+  tournaments.
+- Effort: 3-5 weeks. Scores: Learning 5, UI 3, Complexity 4, Reuse 5.
+
+### Island Wake
+
+- Number: 102
+- ID: game-island-wake
+- Category: water racing and stunt game.
+- Core loop: race personal watercraft through changing waves while balancing
+  speed, turning, and stability.
+- Godot concepts: buoyancy approximations, procedural waves, vehicle handling,
+  weather states, course gates.
+- Menu/UI focus: course radar, lap information, balance indicator, weather
+  forecast.
+- V1 features: two watercraft, three courses, dynamic waves, time trials.
+- Stretch features: storm races, rescue events, open-water exploration, local
+  multiplayer.
+- Expansion hooks: AI racers; local split-screen; hosted weekly conditions.
+- Effort: 3-5 weeks. Scores: Learning 5, UI 2, Complexity 5, Reuse 4.
+
+### Rescue Wings
+
+- Number: 103
+- ID: game-rescue-wings
+- Category: relaxed aviation challenge.
+- Core loop: complete precision flying, landing, rescue, and photography
+  challenges using unusual aircraft.
+- Godot concepts: simplified flight physics, rings and checkpoints, scoring
+  zones, wind simulation, replay cameras.
+- Menu/UI focus: instruments, mission briefing, medal scores, replay camera.
+- V1 features: hang glider, gyrocopter, jetpack, six missions.
+- Stretch features: island free flight, emergencies, cooperative rescue
+  missions.
+- Expansion hooks: AI instructors; pass-and-play scores; hosted flight
+  challenges.
+- Effort: 2-4 weeks. Scores: Learning 5, UI 3, Complexity 4, Reuse 4.
+
+### Branching Star Squadron
+
+- Number: 104
+- ID: game-branching-star-squadron
+- Category: arcade rail shooter.
+- Core loop: fly short missions, rescue allies, lock onto targets, and discover
+  alternate routes through performance objectives.
+- Godot concepts: spline movement, lock-on weapons, scripted encounters,
+  branching campaign state, wingmate AI.
+- Menu/UI focus: targeting display, wingmate status, route map, mission score.
+- V1 features: four missions, two route branches, three weapons, one boss.
+- Stretch features: all-range combat, cooperative wingmates, procedural
+  challenge runs.
+- Expansion hooks: AI squad dialogue; local cooperative gunners; hosted score
+  attacks.
+- Effort: 3-5 weeks. Scores: Learning 5, UI 3, Complexity 4, Reuse 5.
+
+### Reactor League
+
+- Number: 105
+- ID: game-reactor-league
+- Category: extreme anti-gravity racing.
+- Core loop: maintain high speed, manage vehicle energy, boost strategically,
+  and eliminate rivals on hazardous tracks.
+- Godot concepts: spline-assisted vehicle physics, magnetic track adhesion,
+  boost energy, collision damage, large racing fields.
+- Menu/UI focus: energy bar, speedometer, rival tracker, machine tuning.
+- V1 features: six vehicles, four tracks, boost, collision damage.
+- Stretch features: track generator, elimination league, vehicle construction.
+- Expansion hooks: racing bots; local split-screen; hosted tournaments.
+- Effort: 4-6 weeks. Scores: Learning 5, UI 3, Complexity 5, Reuse 5.
+
+### Briefcase Protocol
+
+- Number: 106
+- ID: game-briefcase-protocol
+- Category: objective-based arena shooter.
+- Core loop: compete in compact maps using unusual objectives such as briefcase
+  capture, territory control, and elimination variants.
+- Godot concepts: first-person controller, hitscan weapons, inventory,
+  objective scripting, bot AI, multiplayer synchronization.
+- Menu/UI focus: weapon inventory, objective tracker, radar, match setup,
+  scoreboard.
+- V1 features: two maps, six weapons, briefcase capture, elimination and
+  territory modes.
+- Stretch features: gadgets, bots with personalities, destructible doors,
+  asymmetric missions.
+- Expansion hooks: strong AI bots; excellent local split-screen; hosted private
+  matches.
+- Effort: 4-7 weeks. Scores: Learning 5, UI 3, Complexity 5, Reuse 5.
+
+### Primal Expedition
+
+- Number: 107
+- ID: game-primal-expedition
+- Category: exploration shooter.
+- Core loop: navigate dense wilderness, hunt creatures, uncover ruins, and
+  assemble powerful weapons.
+- Godot concepts: first-person combat, creature AI, fog and visibility,
+  interconnected level design, weapon progression.
+- Menu/UI focus: weapon wheel, compass, ruin map, creature journal.
+- V1 features: one jungle region, five creatures, four weapons, one ruin.
+- Stretch features: climbing, survival systems, cooperative expeditions, giant
+  bosses.
+- Expansion hooks: AI tracker companion; local play is limited; hosted co-op
+  hunting.
+- Effort: 4-7 weeks. Scores: Learning 5, UI 3, Complexity 5, Reuse 5.
+
+### Bomb Fortress
+
+- Number: 108
+- ID: game-bomb-fortress
+- Category: 3D bomb puzzle arena.
+- Core loop: place bombs, chain explosions, throw opponents, and reshape arena
+  routes in short local matches.
+- Godot concepts: grid-aware explosions, bomb physics, destructible terrain,
+  local multiplayer, power-ups, match management.
+- Menu/UI focus: power-up display, round score, arena overview, modifier
+  selection.
+- V1 features: four-player local play, three arenas, throwable bombs,
+  destructible blocks.
+- Stretch features: adventure puzzles, remote bombs, moving arenas, online
+  matchmaking.
+- Expansion hooks: AI bombers; excellent local multiplayer; hosted party rooms.
+- Effort: 1-3 weeks. Scores: Learning 5, UI 3, Complexity 3, Reuse 5.
+
+### Pocket Party Stadium
+
+- Number: 109
+- ID: game-pocket-party-stadium
+- Category: local minigame collection.
+- Core loop: compete in rapid physical and timing-based challenges across a
+  tournament playlist.
+- Godot concepts: reusable round manager, scene switching, shared input
+  framework, scoring, minigame rules.
+- Menu/UI focus: player join screen, instructions, tournament board, results,
+  minigame voting.
+- V1 features: six minigames, four players, tournament playlist.
+- Stretch features: team games, modifiers, online rooms, community-created
+  games.
+- Expansion hooks: AI fill players; excellent local play; hosted party lobbies.
+- Effort: 2-4 weeks. Scores: Learning 5, UI 4, Complexity 4, Reuse 5.
+
+### Clockwork Village
+
+- Number: 110
+- ID: game-clockwork-village
+- Category: repeating-time adventure simulation.
+- Core loop: investigate a small village over a repeating cycle and alter
+  interconnected character schedules.
+- Godot concepts: scheduled NPC behaviour, persistent flags, dialogue graphs,
+  time simulation, save-state separation.
+- Menu/UI focus: timeline notebook, character relationships, quest clues, cycle
+  controls.
+- V1 features: one village, eight characters, one day cycle, three
+  interconnected mysteries.
+- Stretch features: alternate timelines, disguises, procedural incidents,
+  cooperative investigation.
+- Expansion hooks: AI-generated rumours as optional flavour; local play is
+  limited; hosted shared mystery seeds.
+- Effort: 4-7 weeks. Scores: Learning 5, UI 5, Complexity 5, Reuse 5.
+
+### Paperbound Quest
+
+- Number: 111
+- ID: game-paperbound-quest
+- Category: 2.5D comedic role-playing game.
+- Core loop: explore diorama environments, recruit companions, and use timed
+  inputs in turn-based battles.
+- Godot concepts: 2D characters in 3D spaces, dialogue systems, turn queues,
+  timed-action combat, companion abilities.
+- Menu/UI focus: party screen, badge loadout, dialogue boxes, battle commands.
+- V1 features: one town, one dungeon, two companions, six enemy types.
+- Stretch features: branching dialogue, cooking, badges, audience reactions.
+- Expansion hooks: AI battle hints; local second-player companion; hosted
+  challenge battles.
+- Effort: 4-7 weeks. Scores: Learning 5, UI 5, Complexity 4, Reuse 5.
+
+### Grapple Circuit
+
+- Number: 112
+- ID: game-grapple-circuit
+- Category: arcade wrestling sandbox.
+- Core loop: grapple, counter, use the environment, build momentum, and trigger
+  finishing moves.
+- Godot concepts: hierarchical combat states, contextual animations, stamina,
+  grappling sockets, local multiplayer.
+- Menu/UI focus: momentum meters, wrestler creator, move selection, match rules.
+- V1 features: four wrestlers, one ring, grapples, counters, pinning.
+- Stretch features: backstage arenas, character creator, tournaments, tag teams.
+- Expansion hooks: AI wrestlers; excellent local multiplayer; hosted leagues.
+- Effort: 4-7 weeks. Scores: Learning 5, UI 4, Complexity 5, Reuse 4.
