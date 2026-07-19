@@ -5,7 +5,7 @@ to a game.
 
 ## Learning Order
 
-1. WebSocket echo server and browser client.
+1. Minimal echo server and Godot client.
 2. Room creation and join flow.
 3. Shared timer and ready state.
 4. Authoritative server state for a tiny simulation.

@@ -14,17 +14,18 @@ entity lifecycle management.
 
 ## Core Systems
 
-- Game loop: fixed-step simulation with Canvas rendering.
+- Game loop: fixed-step simulation with Godot rendering.
 - Input: keyboard state and fire cooldown.
 - Movement: rotation, thrust, velocity, friction, and screen wrapping.
 - Collision: ship, asteroid, and projectile circles.
 - Scoring: points for destroyed asteroids and wave survival.
+- UI: lives, score, wave counter, pause/settings flow, and restart summary.
 
 ## Implementation Notes
 
 Asteroids should drive the first careful discussion about shared math helpers.
-Do not extract a general entity system until the implementation proves what is
-actually duplicated.
+Do not extract a general entity system or UI framework until the implementation
+proves what is actually duplicated.
 
 ## Next Improvements
 
