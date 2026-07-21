@@ -17,6 +17,7 @@ coverage/
 .vitest/
 playwright-report/
 test-results/
+**/.godot/
 
 # OS/editor noise
 .DS_Store

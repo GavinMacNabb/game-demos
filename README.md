@@ -24,7 +24,7 @@ docs/
   GAME_IDEAS.md       Scored catalog of candidate demos.
   GAME_TEMPLATE.md    Checklist for adding a new game demo.
 games/
-  pong/               First planned demo.
+  pong/               Playable Pong prototype.
   asteroids/          Planned movement and entity demo.
   shared/             Shared Godot helpers, added only when useful.
 experiments/
@@ -69,5 +69,5 @@ to individual games. The likely progression is:
 
 ## Current Status
 
-This repo is in planning/scaffolding mode. The next step is to establish the
-initial Godot project conventions and implement Pong as the first playable demo.
+The repo has its first playable Godot prototype under `games/pong`. Breakout
+and Snake have planning docs in place for the next first-wave demos.
